@@ -1,0 +1,3 @@
+# Text Classification by TensorFlow
+
+This project implements advanced text classification models using TensorFlow and natural language processing techniques. The system automatically categorizes text data into predefined categories, enabling applications such as sentiment analysis, spam detection, and topic classification. By leveraging neural networks and embedding layers, the model achieves high accuracy in understanding and classifying textual content. The repository includes complete Jupyter notebooks with data preprocessing, tokenization, model architecture, training, and evaluation. This tool demonstrates practical applications of deep learning in NLP tasks and can be adapted for various text analysis use cases in business, research, and automation.
